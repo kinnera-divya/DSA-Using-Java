@@ -8,6 +8,7 @@ A structured collection of Java solutions to Data Structures and Algorithms prob
 - Collections & Hashing
 - Linked Lists
 - Two Pointers
+- Sortings
 
 **Programming Language:** Java
 
