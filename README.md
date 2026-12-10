@@ -1,23 +1,14 @@
-# DSA Using Java
+# Java DSA Practice 🚀
 
-This repository contains my Data Structures and Algorithms practice programs using Java.
+A structured collection of Java solutions to Data Structures and Algorithms problems, covering fundamental concepts and commonly used problem-solving techniques.
 
-## Topics Covered
+### Topics Covered
+- Arrays
+- Searching Algorithms
+- Collections & Hashing
+- Linked Lists
+- Two Pointers
 
-### 1. Searching
-- Linear Search
-- Binary Search
-- String Searching
+**Programming Language:** Java
 
-### 2. Arrays
-- Array Operations
-- Duplicate Elements
-- Array Rotation
-- Maximum and Minimum Elements
-- Matrix Operations
-
-## Language
-Java
-
-## Purpose
-Learning Data Structures and Algorithms and preparing for Java coding interviews.
+**Focus:** Building strong DSA fundamentals, improving algorithmic thinking, and developing efficient solutions to coding challenges.
